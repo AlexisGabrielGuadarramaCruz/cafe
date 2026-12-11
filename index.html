@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Aroma, cafetería artesanal en el centro de la ciudad: menú, ubicación, contacto y pedidos.">
+  <title>Café Aroma | Cafetería artesanal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <a class="logo" href="index.html">Café Aroma</a>
+    <nav aria-label="Navegación principal">
+      <a href="#menu">Menú</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#contacto">Contacto</a>
+      <a href="pedidos.php">Pedidos</a>
+      <a class="boton boton-claro" href="login.php">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="portada">
+      <div>
+        <h1>Café de especialidad, tostado con calma</h1>
+        <p>Cafetería artesanal en el centro de la ciudad.</p>
+        <a class="boton" href="pedidos.php">Hacer un pedido</a>
+        <a class="boton boton-borde" href="#contacto">Contáctanos</a>
+      </div>
+      <img src="img/portada.svg" alt="Ilustración de una taza de café humeante">
+    </section>
+
+    <section id="menu" class="seccion">
+      <h2>Nuestro menú</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <img src="img/americano.svg" alt="Taza de café americano">
+          <h3>Café americano</h3>
+          <p>Grano de altura, sabor limpio.</p>
+          <strong>$35</strong>
+        </article>
+        <article class="tarjeta">
+          <img src="img/capuchino.svg" alt="Taza de capuchino con espuma">
+          <h3>Capuchino</h3>
+          <p>Espresso con leche cremosa.</p>
+          <strong>$50</strong>
+        </article>
+        <article class="tarjeta">
+          <img src="img/frappe.svg" alt="Vaso de frappé con popote">
+          <h3>Frappé de moka</h3>
+          <p>Frío, con chocolate y crema.</p>
+          <strong>$65</strong>
+        </article>
+        <article class="tarjeta">
+          <img src="img/pan.svg" alt="Pan dulce tipo concha">
+          <h3>Concha artesanal</h3>
+          <p>Horneada cada mañana.</p>
+          <strong>$25</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion dos-columnas">
+      <div>
+        <h2>Ubicación</h2>
+        <address>
+          Calle Hidalgo 25, Centro<br>
+          Lunes a sábado, 8:00 a 20:00 h<br>
+          Tel. <a href="tel:+525500000000">55 0000 0000</a>
+        </address>
+      </div>
+      <img src="img/mapa.svg" alt="Croquis: Café Aroma está sobre la calle Hidalgo, frente a la plaza central">
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Contacto rápido</h2>
+      <form class="formulario" action="contacto.php" method="post">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" maxlength="60" autocomplete="name" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" maxlength="100" autocomplete="email" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" maxlength="500" required></textarea>
+
+        <button class="boton" type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <a class="flotante boton" href="#contacto">✉ Contacto</a>
+
+  <footer class="pie">
+    <p>© 2026 Café Aroma. Proyecto escolar.</p>
+  </footer>
+</body>
+</html>

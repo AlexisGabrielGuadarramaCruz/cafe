@@ -1,0 +1,3 @@
+{"fecha":"2026-12-10 18:58:36","nombre":"Alexis Gabriel Guadarrama Cruz","correo":"20253ds160@utez.edu.mx","mensaje":"ola"}
+{"fecha":"2026-12-10 19:17:00","nombre":"Alexis","correo":"guadarrama2000el@gmail.com","mensaje":"Muy buen servicio"}
+{"fecha":"2026-12-10 19:27:16","nombre":"Alexis","correo":"guadarrama2000el@gmail.com","mensaje":"Hola"}

@@ -1,0 +1,116 @@
+/* ===== Variables y base ===== */
+:root {
+  --cafe: #4e2f1e;
+  --cafe-claro: #8a5a36;
+  --crema: #fbf6ef;
+  --texto: #2b1d14;
+  --blanco: #ffffff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--crema);
+}
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { color: var(--cafe); line-height: 1.25; }
+h1 { font-size: 2.4rem; margin-bottom: .8rem; }
+h2 { font-size: 1.8rem; margin-bottom: 1.2rem; }
+a { color: var(--cafe); }
+
+/* ===== Accesibilidad ===== */
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 1rem; top: 1rem; z-index: 20; background: var(--blanco); padding: .5rem 1rem; }
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible { outline: 3px solid #d9822b; outline-offset: 2px; }
+
+/* ===== Barra de navegación ===== */
+.barra {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem;
+  padding: .8rem 5%;
+  background: var(--cafe);
+}
+.logo { color: var(--blanco); font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.barra nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; }
+.barra nav a { color: var(--blanco); text-decoration: none; }
+.barra nav a:hover { text-decoration: underline; }
+
+/* ===== Botones ===== */
+.boton {
+  display: inline-block; min-height: 44px;
+  padding: .55rem 1.2rem;
+  border: 2px solid var(--cafe); border-radius: 8px;
+  background: var(--cafe); color: var(--blanco);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.boton:hover { background: var(--cafe-claro); border-color: var(--cafe-claro); }
+.boton-borde { background: transparent; color: var(--cafe); }
+.boton-borde:hover { color: var(--blanco); }
+.barra nav a.boton-claro { background: var(--crema); border-color: var(--crema); color: var(--cafe); }
+.flotante { position: fixed; right: 1rem; bottom: 1rem; z-index: 15; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
+
+/* ===== Secciones ===== */
+.portada, .dos-columnas {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;
+}
+.portada { padding: 3rem 5%; background: #efe0cc; }
+.portada p { margin-bottom: 1.5rem; }
+.seccion { padding: 3rem 5%; scroll-margin-top: 4.5rem; }
+address { font-style: normal; }
+
+/* ===== Tarjetas del menú ===== */
+.tarjetas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.tarjeta {
+  background: var(--blanco); border-radius: 12px; padding: 1rem; text-align: center;
+  box-shadow: 0 2px 10px rgba(78,47,30,.12);
+}
+.tarjeta img { width: 100%; border-radius: 8px; margin-bottom: .6rem; }
+
+/* ===== Formularios ===== */
+.formulario {
+  display: flex; flex-direction: column; gap: .4rem;
+  max-width: 480px; padding: 1.5rem;
+  background: var(--blanco); border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(78,47,30,.12);
+}
+.formulario label { font-weight: 600; margin-top: .5rem; }
+input, select, textarea {
+  width: 100%; padding: .6rem; font: inherit;
+  border: 1px solid #8c7b6e; border-radius: 6px; background: var(--blanco); color: var(--texto);
+}
+.formulario .boton { margin-top: 1rem; }
+
+/* ===== Páginas PHP ===== */
+.contenedor { max-width: 900px; margin: 0 auto; padding: 2.5rem 5%; min-height: 70vh; }
+.contenedor .formulario { margin: 0 auto 2rem; }
+.contenedor > h1, .contenedor > h2 { text-align: center; }
+.aviso { max-width: 480px; margin: 0 auto 1rem; padding: .8rem 1rem; border-radius: 8px; }
+.error { background: #fde8e6; color: #8c1d12; }
+.exito { background: #e5f4e5; color: #1d5c22; }
+.centrado { text-align: center; margin-bottom: 1rem; }
+.tabla-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--blanco); }
+th, td { padding: .6rem; border-bottom: 1px solid #e3d5c5; text-align: left; }
+th { background: var(--cafe); color: var(--blanco); }
+td button { padding: .3rem .8rem; min-height: 36px; }
+.pie { padding: 1.5rem 5% 5rem; text-align: center; background: var(--cafe); color: var(--blanco); }
+
+/* ===== Diseño responsivo ===== */
+/* Tableta */
+@media (max-width: 900px) {
+  .tarjetas { grid-template-columns: repeat(2, 1fr); }
+  h1 { font-size: 2rem; }
+}
+/* Celular */
+@media (max-width: 600px) {
+  .portada, .dos-columnas { grid-template-columns: 1fr; text-align: center; }
+  .tarjetas { grid-template-columns: 1fr; }
+  .barra { position: static; justify-content: center; }
+  .barra nav { justify-content: center; gap: .8rem; }
+  .formulario { text-align: left; }
+  .portada .boton { width: 100%; margin-bottom: .6rem; }
+}
